@@ -4,6 +4,13 @@ Before being able to run the project you need to configure it.
 
 **Note: For the Android build you need to replace the DataScheme in the MsalActivity, to use your msal id.**
 
+## Pre-Requisites
+* Have an Azure Account, there are multiple ways to obtain access to Microsoft Azure
+  * Visual Studio Dev Essentials Benefits: https://visualstudio.microsoft.com/dev-essentials/
+  * Azure For Students: https://azure.microsoft.com/en-us/free/students/
+  * Microsoft for Startups: https://www.microsoft.com/en-us/startups?rtc=1
+
+## Setup Steps
 * Install EF Core Power Tools: https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 * Create an Azure SQL Server database and publish the database project
 * Get Your Key from RapiApi: https://rapidapi.com/pti-costa-rica-pti-costa-rica-default/api/pti-microservices-library
