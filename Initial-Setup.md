@@ -1,5 +1,7 @@
 Before being able to run the project you need to configure it.
 
+**Note: You can find the settings placeholders here: https://github.com/pticostaricags/FairPlaySocial/tree/main/src/FairPlaySocialSln/SettingsPlaceholders**
+
 * Install EF Core Power Tools: https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 * Create an Azure SQL Server database and publish the database project
 * Get Your Key from RapiApi: https://rapidapi.com/pti-costa-rica-pti-costa-rica-default/api/pti-microservices-library
