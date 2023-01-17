@@ -1,7 +1,6 @@
 Before being able to run the project you need to configure it.
 
 * Install EF Core Power Tools: https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
-* Create and Azure Video Indexer Account and generate a key
 * Create an Azure SQL Server database and publish the database project
 * Get Your Key from RapiApi: https://rapidapi.com/pti-costa-rica-pti-costa-rica-default/api/pti-microservices-library
 * Create the Azure AD B2C Apps: https://docs.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-with-azure-active-directory?view=aspnetcore-5.0
@@ -9,6 +8,8 @@ Before being able to run the project you need to configure it.
 * Create a Free Azure Text Analytics Resource
 * Create a Free Azure App Configuration resource and configure it with your correct values.
 * Add the Azure App Configuration Connection string to the server projects secrets.json
+* Get a Key From IpStack: https://ipstack.com/
+* Get a Key From IpData: https://ipdata.co/
 * Create a Test User in your Azure AD B2C Dev Environment
 * Configure the App for Testing: https://docs.microsoft.com/en-us/azure/active-directory-b2c/add-ropc-policy?tabs=app-reg-ga&pivots=b2c-user-flow
 * Configure the Tests project secrets.json with the required configuration. You can see the placeholder in the SettingsPlaceHolder folder
