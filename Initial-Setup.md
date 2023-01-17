@@ -3,7 +3,7 @@ Before being able to run the project you need to configure it.
 * Install EF Core Power Tools: https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 * Create an Azure SQL Server database and publish the database project
 * Get Your Key from RapiApi: https://rapidapi.com/pti-costa-rica-pti-costa-rica-default/api/pti-microservices-library
-* Create the Azure AD B2C Apps: https://docs.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-with-azure-active-directory?view=aspnetcore-5.0
+* Create the Azure AD B2C Apps: https://learn.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-with-azure-active-directory?view=aspnetcore-7.0
 * Create a Free Azure Translator Resource
 * Create a Free Azure Text Analytics Resource
 * Create a Free Azure App Configuration resource and configure it with your correct values.
