@@ -10,3 +10,4 @@
 * Multi-platform support
   * Web with Blazor WebAssembly
   * Android native, iOS native and Windows native with MAUI Blazor
+* Automated Testing
