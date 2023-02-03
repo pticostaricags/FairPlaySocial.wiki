@@ -1,4 +1,4 @@
-# Bugs
+## Bugs
 
 You can check the list of known issues here
 
