@@ -15,3 +15,4 @@
   * End-To-End Testing using Playwright
 * Integration with Microsoft Clarity
 * Visitors Activity Logging for Analytics
+* Blazor WebAssembly Pre-Rendering for Search Engine Optimization
